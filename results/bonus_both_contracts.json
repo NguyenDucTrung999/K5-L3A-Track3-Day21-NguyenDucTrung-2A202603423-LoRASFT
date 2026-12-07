@@ -1,0 +1,35 @@
+{
+ "contracts": [
+  "tool",
+  "sql"
+ ],
+ "dataset": {
+  "read": 1058,
+  "after_verdict_filter": 782,
+  "after_dedupe": 727,
+  "rows": 1407,
+  "tokens": 1224073,
+  "supervised_tokens": 46029,
+  "supervised_share": 0.0376
+ },
+ "trainable_params": 10092544,
+ "wall_s": 549.6,
+ "tool_zero": {
+  "pass_k": 0.8833,
+  "pass1": 0.9056,
+  "format": 1.0,
+  "tokens_per_solved": 3740
+ },
+ "sql_zero": {
+  "pass_k": 0.9667,
+  "pass1": 0.9667,
+  "format": 1.0,
+  "tokens_per_solved": 300
+ },
+ "sql_few": {
+  "pass_k": 0.75,
+  "pass1": 0.7611,
+  "format": 1.0,
+  "tokens_per_solved": 670
+ }
+}

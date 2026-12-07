@@ -125,6 +125,7 @@ def train(cfg: Config) -> dict:
 
     load_dtype = torch.bfloat16 if dev.precision == "bf16" else torch.float32   # fp16 AMP wants fp32 masters
     model = AutoModelForCausalLM.from_pretrained(cfg.model_id, dtype=load_dtype)
+    model.use_kernels = False  # kernels/liger-kernels requires triton, which is unavailable on Windows
     model.config.use_cache = False
     lcfg = LoraConfig(r=cfg.r, lora_alpha=cfg.alpha, lora_dropout=cfg.dropout,
                       target_modules=cfg.target_modules, task_type="CAUSAL_LM")

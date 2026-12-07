@@ -1,0 +1,22 @@
+{
+ "target_modules": [
+  "q_proj",
+  "v_proj"
+ ],
+ "r": 64,
+ "alpha": 128,
+ "trainable_params": 9175040,
+ "wall_s": 432.7,
+ "tool_zero": {
+  "pass_k": 0.9833,
+  "pass1": 0.9944,
+  "format": 1.0,
+  "tokens_per_solved": 3407
+ },
+ "sql_few": {
+  "pass_k": 0.0667,
+  "pass1": 0.2167,
+  "format": 0.7833,
+  "tokens_per_solved": 2369
+ }
+}

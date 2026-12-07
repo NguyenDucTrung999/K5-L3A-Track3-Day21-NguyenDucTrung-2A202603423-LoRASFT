@@ -1,0 +1,8 @@
+{
+ "file": "n21-Q4_K_M.gguf",
+ "template_kwargs_sent": false,
+ "pass_k": 0.1833,
+ "pass1": 0.2667,
+ "format": 0.8895,
+ "tokens_per_solved": 7983
+}

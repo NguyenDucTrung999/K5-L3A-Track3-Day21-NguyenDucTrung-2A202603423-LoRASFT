@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenDucTrung-2A202603423-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyen Duc Trung (trưởng nhóm) | 2A202603423 | Thực hiện toàn bộ bài lab (CP1–CP4 & Bonus) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenDucTrung-2A202603423
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4 (+ Bonus)
+- Đã làm gì: Thiết lập môi trường, chạy kiểm tra mask audit (CP1), huấn luyện LoRA SFT trên `Qwen/Qwen3-0.6B` cho contract `tool` (CP2), đánh giá so sánh công bằng base (`zero`/`few`) vs adapted (`zero`) kèm kiểm tra regression trên `sql` (CP3), export và kiểm thử round-trip GGUF (`f16`, `Q8_0`, `Q4_K_M`) qua `llama-server` (CP4), cùng 3 thí nghiệm Bonus (`--no-template-kwargs`, `--target q_proj,v_proj`, `--contracts tool sql`).
+- Đóng góp: 100%
